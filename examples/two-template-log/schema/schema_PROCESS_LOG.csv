@@ -1,0 +1,9 @@
+col_no,column,section,equipment,tag,unit,printed_range,kind,notes
+1,feed_flow_t_hr,Feed,P-101,FT-101,t/hr,,numeric,"integer, usually constant"
+2,heater_outlet_temp_c,Heater,E-201,TT-201,degC,,numeric,1 decimal
+3,column_top_temp_c,Column,C-301,TT-301,degC,240-260,numeric,1 decimal; printed target range
+4,column_vacuum_mbar,Column,C-301,PT-301,mbar,,numeric,1 decimal; can be negative (e.g. -0.6)
+5,steam_pressure_bar,Utilities,Steam,PT-401,bar,55-69,numeric,1 decimal; also on BOILER_LOG
+6,filter_a_status,Filters,F-1A,Status,,,text/status,"codes READY, STEP1..STEP8 (see status dictionary)"
+7,filter_b_status,Filters,F-1B,Status,,,text/status,as filter_a_status
+8,product_flow_m3_hr,Product,P-501,FT-501,m3/hr,,numeric,3 decimals (e.g. 1.309) - check every digit
