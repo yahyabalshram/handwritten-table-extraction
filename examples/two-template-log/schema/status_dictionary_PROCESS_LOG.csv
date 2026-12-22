@@ -1,0 +1,10 @@
+code,meaning
+READY,standby
+STEP1,fill
+STEP2,filtration
+STEP3,drying
+STEP4,empty
+STEP5,cleaning
+STEP6,vibrate
+STEP7,circulate
+STEP8,backflush
