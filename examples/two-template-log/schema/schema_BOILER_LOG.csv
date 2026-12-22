@@ -1,0 +1,6 @@
+col_no,column,section,equipment,tag,unit,printed_range,kind,notes
+1,steam_temperature_c,Boiler,B-1,Steam temperature,degC,,numeric,1 decimal
+2,steam_pressure_bar,Boiler,B-1,Steam pressure,bar,,numeric,1 decimal; also on PROCESS_LOG
+3,fuel_type,Boiler,B-1,Type of fuel,,,pre-printed,printed GAS on every row; FLAG handwriting over it
+4,smoke,Boiler,B-1,Smoke,,,circled choice,printed Clear/Black; record the circled word; none circled -> empty + FLAG unmarked
+5,remarks,Boiler,B-1,Remarks,,,text,free text per row; signatures and verify-by columns are NOT transcribed
